@@ -1,0 +1,161 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "experience": "Nuestra experiencia",
+    "solutions": "Nuestras soluciones",
+    "articles": "Artículos",
+    "scheduleDemo": "Agendar Demo"
+  },
+  "home": {
+    "hero": {
+      "title": "Soluciones que impulsan tu gestión previsional",
+      "description": "Ofrecemos soluciones tecnológicas especializadas para fondos de pensiones, aseguradoras y entidades financieras en Latinoamérica.",
+      "cta": "Ver nuestras soluciones"
+    },
+    "experience": {
+      "sectionTitle": "Lo que nos hace diferentes en la gestión pensional",
+      "card1Title": "Escala regional",
+      "card1Desc": "Presencia en El Salvador, Bolivia, Perú, Colombia, Honduras y otros países.",
+      "card2Title": "Cumplimiento regulatorio",
+      "card2Desc": "Actualizaciones continuas ante cambios normativos.",
+      "card3Title": "Escala regional comprobada y en expansión",
+      "card3Desc": "Crecimiento constante en nuevos mercados de Latinoamérica.",
+      "card4Title": "Acompañamiento en transformación digital",
+      "card4Desc": "Consultoría y soporte técnico especializado para cada cliente."
+    },
+    "stats": {
+      "stat1Value": "+40",
+      "stat1Label": "años de experiencia",
+      "stat2Value": "+30",
+      "stat2Label": "años de experiencia",
+      "stat3Value": "+12",
+      "stat3Label": "millones de afiliados administrados en Colombia y Latam",
+      "stat4Value": "+90,000",
+      "stat4Label": "usuarios activos en la plataforma"
+    },
+    "certifications": {
+      "sectionTitle": "Certificaciones que respaldan nuestra calidad",
+      "iso27001": "ISO 27001",
+      "isae3402": "ISAE 3402",
+      "iso9001": "ISO 9001"
+    },
+    "solutions": {
+      "sectionTitle": "Nuestras soluciones",
+      "sectionDesc": "Soluciones digitales especializadas para la gestión previsional.",
+      "pensiones": "Soluciones para pensiones",
+      "pensionesDesc": "Software especializado para la administración integral de fondos de pensiones.",
+      "software": "Desarrollo de software a la medida",
+      "softwareDesc": "Creamos soluciones tecnológicas personalizadas que se adaptan a tus procesos de negocio.",
+      "uxui": "Diseño y desarrollo UX/UI",
+      "uxuiDesc": "Diseñamos experiencias digitales centradas en el usuario para maximizar la usabilidad."
+    },
+    "faq": {
+      "sectionTitle": "Preguntas frecuentes",
+      "q1": "¿Qué tipo de soluciones ofrece Heinsohn para fondos de pensiones?",
+      "a1": "Ofrecemos una plataforma previsional modular y escalable que permite gestionar pensiones obligatorias, voluntarias, cesantías y rentas vitalicias con total trazabilidad y cumplimiento normativo.",
+      "q2": "¿En qué países opera Heinsohn?",
+      "a2": "Tenemos presencia activa en Colombia, El Salvador, Bolivia, Perú, Honduras y otros países de Latinoamérica.",
+      "q3": "¿Cómo garantizan la seguridad de la información?",
+      "a3": "Contamos con certificaciones ISO 27001, ISAE 3402 e ISO 9001 que respaldan nuestros procesos de seguridad, control y calidad.",
+      "q4": "¿Puedo solicitar una demostración de la plataforma?",
+      "a4": "Sí, puedes agendar una demo personalizada a través del botón 'Agendar Demo' en nuestra página.",
+      "q5": "¿Qué diferencia a Heinsohn de otros proveedores de software?",
+      "a5": "Más de 40 años de experiencia, presencia regional, cumplimiento regulatorio continuo y una plataforma 100% web modular y parametrizable."
+    }
+  },
+  "solutions": {
+    "pensiones": {
+      "breadcrumb": "Soluciones / Soluciones digitales / Ingeniería de software previsional",
+      "statsLabel": "+40 años de experiencia | +7 millones de afiliados",
+      "title": "Soluciones para pensiones",
+      "description": "Nuestro software está diseñado para fondos de pensiones, aseguradoras y entidades financieras que buscan transformar su gestión. Con nuestras plataformas puedes administrar cesantías, pensiones obligatorias y voluntarias, y liquidar rentas vitalicias con total trazabilidad, eficiencia y cumplimiento normativo.",
+      "cta": "Habla con un experto en pensiones",
+      "stat1Value": "+12",
+      "stat1Label": "millones de afiliados administrados en Colombia y Latam",
+      "stat2Value": "+30",
+      "stat2Label": "años de experiencia",
+      "stat3Value": "+90,000",
+      "stat3Label": "usuarios activos en la plataforma",
+      "challengesTitle": "Retos del sistema de pensiones en Latinoamérica y cómo puedes gestionarlo con nuestro software",
+      "challengesSubtitle": "El sistema de pensiones en América Latina enfrenta transformaciones que requieren visión y tecnología:",
+      "challenge1Title": "Envejecimiento poblacional",
+      "challenge1Desc": "Más jubilados demandan procesos ágiles y sostenibles.",
+      "challenge2Title": "Sostenibilidad financiera",
+      "challenge2Desc": "Los déficits en sistemas de reparto impulsan la diversificación en fondos de capitalización.",
+      "challenge3Title": "Digitalización de trámites",
+      "challenge3Desc": "Los afiliados esperan autogestión, trazabilidad y una experiencia 100% digital.",
+      "challenge4Title": "Presión regulatoria",
+      "challenge4Desc": "Normativas cambiantes exigen reportes confiables y actualizados.",
+      "challenge5Title": "Nómina de pensionados",
+      "challenge5Desc": "El pago masivo necesita liquidación transparente y sin errores.",
+      "challenge6Title": "Nuevos actores",
+      "challenge6Desc": "Aseguradoras y multifondos intensifican la competencia y elevan los estándares de servicio.",
+      "modulesTitle": "Una plataforma previsional única, modular y escalable",
+      "modulesDesc": "Nuestro software previsional centraliza la administración del sistema de pensiones en un único core tecnológico, desde el cual es posible gestionar de forma integrada pensiones obligatorias, voluntarias, cesantías y rentas vitalicias.",
+      "modulesDesc2": "Su diseño modular y parametrizable permite adaptarse a la regulación de cada país en LATAM, manejar altos volúmenes operativos y garantizar trazabilidad, control y consistencia de la información a lo largo de todo el ciclo previsional.",
+      "module1Title": "Módulo de Pensiones obligatorias",
+      "module1Desc": "Gestiona el ciclo completo del afiliado, desde el diseño, vinculación hasta el reconocimiento y pago de la pensión, bajo distintos regímenes y marcos normativos.",
+      "module1Features": "Administración de afiliaciones, historia laboral y cotizaciones.|Liquidación de pensiones en esquemas de capitalización, reparto o mixtos.|Gestión de novedades, traslados, retiros y cambios de estado.|Nómina de pensionados integrada, con procesos masivos y control total.|Parametrización normativa por país y actualización continua ante cambios regulatorios.|Integración con sistemas regulatorios, contables y de recaudo.|Generación de reportes ejecutivos y detallados.|Diseñado pensando en la experiencia del usuario para una mayor facilidad de uso.|Visión 360° del afiliado y empleadores, brindando acceso unificado a cuentas bancarias, relaciones y estado de las obligaciones.",
+      "module1Stat": "Administramos el 48% de las pensiones obligatorias en Colombia, que representan USD 63 billones",
+      "module1Cta": "Explora el módulo de pensiones obligatorias",
+      "module2Title": "Módulo de Rentas vitalicias y nómina de pensionados",
+      "module2Desc": "Administra la liquidación y pago periódico de rentas vitalicias y la nómina de pensionados desde una plataforma 100 % web y altamente automatizada.",
+      "module2Features": "Liquidación automática de rentas vitalicias.|Gestión de sobrevivencias, sustituciones y temporalidades.|Procesos masivos de cálculo y dispersión de pagos.|Notificaciones al pensionado sobre pagos y ajustes.|Gestor documental integrado para auditoría y trazabilidad.|Expediente electrónico, notificaciones, integración con gestor documental, componente de cargue y generación de archivos.|Se adapta a fondos de pensiones, aseguradoras y empresas de riesgos laborales, permitiéndote gestionar tanto nóminas de pensionados como rentas vitalicias en un solo lugar.",
+      "module2Cta": "Conoce el módulo de rentas vitalicias",
+      "module3Title": "Módulo de Pensiones voluntarias",
+      "module3Desc": "Gestiona esquemas de ahorro previsional voluntario desde una lógica multifondos, flexible y orientada a la autogestión del afiliado, con un conjunto completo de procesos que cubren la gestión financiera, operativa y de riesgos.",
+      "module3Features": "Administración de aportes periódicos y extraordinarios.|Movilidad entre fondos según perfil de riesgo del afiliado.|Gestión integral de afiliados, personas y cuentas.|Gestión financiera, valoración y control de riesgos asociados a los fondos.|Gestión de beneficios tributarios conforme a la normativa local.|Portales de autogestión para afiliados y empleadores.|Reportes regulatorios, contables y de aportes colectivos.|Cierre operativo y financiero de los fondos con trazabilidad total.",
+      "module3Stat": "Administramos el 43% de ahorro voluntario en Colombia, que representan USD 5 billones",
+      "module3Cta": "Descubre el módulo de pensiones voluntarias",
+      "module4Title": "Módulo de Cesantías",
+      "module4Desc": "Administra el ciclo completo de cesantías con altos volúmenes operativos y estrictos controles normativos, desde la gestión de afiliados hasta el cálculo de fondos y los retiros.",
+      "module4Features": "Gestión integral de afiliados y retiros según causales legales.|Liquidación de rendimientos, saldos y pagos.|Administración de planes y beneficios adicionales.|Integración con portales de autogestión, recaudo y contabilidad.|Reportes regulatorios y operativos para la trazabilidad de aportes.",
+      "module4Cta": "Explora el módulo de cesantías",
+      "diffTitle": "Con nuestras soluciones para pensiones obtienes software escalable y seguro, alineados a la regulación y pensadas para garantizar confianza y sostenibilidad.",
+      "diffCta": "Explora nuestras soluciones en pensiones"
+    },
+    "software": {
+      "breadcrumb": "Soluciones / Soluciones digitales / Desarrollo de software a la medida",
+      "statsLabel": "+40 años de experiencia | +200 proyectos entregados",
+      "title": "Desarrollo de software a la medida",
+      "description": "Creamos soluciones tecnológicas personalizadas que se adaptan a tus procesos de negocio, optimizando la eficiencia operativa y acelerando la transformación digital de tu organización.",
+      "cta": "Habla con un experto en desarrollo",
+      "challengesTitle": "Retos en la transformación digital y cómo nuestro software los resuelve",
+      "challengesSubtitle": "Las organizaciones enfrentan desafíos tecnológicos que requieren soluciones a medida:",
+      "modulesTitle": "Soluciones tecnológicas que transforman tu negocio",
+      "modulesDesc": "Nuestro equipo de desarrollo crea software personalizado que se integra con tus sistemas existentes.",
+      "diffTitle": "Con nuestro desarrollo de software obtienes soluciones escalables, seguras y adaptadas a tu negocio.",
+      "diffCta": "Explora nuestras soluciones de software"
+    },
+    "uxui": {
+      "breadcrumb": "Soluciones / Soluciones digitales / Diseño y desarrollo UX/UI",
+      "statsLabel": "+40 años de experiencia | +100 productos diseñados",
+      "title": "Diseño y desarrollo UX/UI",
+      "description": "Diseñamos experiencias digitales centradas en el usuario que maximizan la usabilidad, la accesibilidad y la satisfacción, transformando interfaces complejas en soluciones intuitivas.",
+      "cta": "Habla con un experto en UX/UI",
+      "challengesTitle": "Retos en la experiencia de usuario y cómo los resolvemos",
+      "challengesSubtitle": "Los productos digitales enfrentan desafíos de usabilidad que impactan directamente en el negocio:",
+      "modulesTitle": "Servicios de diseño que elevan tu producto digital",
+      "modulesDesc": "Nuestro equipo de diseño UX/UI crea experiencias digitales que combinan estética y funcionalidad.",
+      "diffTitle": "Con nuestros servicios de UX/UI obtienes diseños centrados en el usuario que impulsan la adopción y la satisfacción.",
+      "diffCta": "Explora nuestros servicios de UX/UI"
+    }
+  },
+  "footer": {
+    "mission": "Impulsamos la transformación digital con soluciones tecnológicas innovadoras y de alta calidad.",
+    "solutionsTitle": "Soluciones",
+    "digitalTransformation": "Transformación digital",
+    "hrPayroll": "Gestión humana y nómina",
+    "companyTitle": "Compañía",
+    "home": "Inicio",
+    "experience": "Nuestra experiencia",
+    "solutions": "Nuestras soluciones",
+    "articles": "Artículos",
+    "copyright": "© 2024 Heinsohn Business Technology. Todos los derechos reservados."
+  },
+  "common": {
+    "learnMore": "Conocer más",
+    "contact": "Contáctanos",
+    "back": "Volver"
+  }
+}

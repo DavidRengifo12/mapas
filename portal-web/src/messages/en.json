@@ -1,0 +1,161 @@
+{
+  "nav": {
+    "home": "Home",
+    "experience": "Our Experience",
+    "solutions": "Our Solutions",
+    "articles": "Articles",
+    "scheduleDemo": "Schedule Demo"
+  },
+  "home": {
+    "hero": {
+      "title": "Solutions that drive your pension management",
+      "description": "We offer specialized technology solutions for pension funds, insurers and financial entities in Latin America.",
+      "cta": "See our solutions"
+    },
+    "experience": {
+      "sectionTitle": "What makes us different in pension management",
+      "card1Title": "Regional scale",
+      "card1Desc": "Presence in El Salvador, Bolivia, Peru, Colombia, Honduras and other countries.",
+      "card2Title": "Regulatory compliance",
+      "card2Desc": "Continuous updates in response to regulatory changes.",
+      "card3Title": "Proven and expanding regional scale",
+      "card3Desc": "Constant growth in new Latin American markets.",
+      "card4Title": "Digital transformation support",
+      "card4Desc": "Specialized consulting and technical support for each client."
+    },
+    "stats": {
+      "stat1Value": "+40",
+      "stat1Label": "years of experience",
+      "stat2Value": "+30",
+      "stat2Label": "years of experience",
+      "stat3Value": "+12",
+      "stat3Label": "million affiliates managed in Colombia and Latam",
+      "stat4Value": "+90,000",
+      "stat4Label": "active users on the platform"
+    },
+    "certifications": {
+      "sectionTitle": "Certifications that back our quality",
+      "iso27001": "ISO 27001",
+      "isae3402": "ISAE 3402",
+      "iso9001": "ISO 9001"
+    },
+    "solutions": {
+      "sectionTitle": "Our solutions",
+      "sectionDesc": "Specialized digital solutions for pension management.",
+      "pensiones": "Pension solutions",
+      "pensionesDesc": "Specialized software for comprehensive pension fund administration.",
+      "software": "Custom software development",
+      "softwareDesc": "We create customized technology solutions that adapt to your business processes.",
+      "uxui": "UX/UI design and development",
+      "uxuiDesc": "We design user-centered digital experiences to maximize usability."
+    },
+    "faq": {
+      "sectionTitle": "Frequently asked questions",
+      "q1": "What kind of solutions does Heinsohn offer for pension funds?",
+      "a1": "We offer a modular and scalable pension platform that allows you to manage mandatory and voluntary pensions, severance pay, and life annuities with full traceability and regulatory compliance.",
+      "q2": "In which countries does Heinsohn operate?",
+      "a2": "We have an active presence in Colombia, El Salvador, Bolivia, Peru, Honduras, and other Latin American countries.",
+      "q3": "How do you ensure information security?",
+      "a3": "We hold ISO 27001, ISAE 3402, and ISO 9001 certifications that support our security, control, and quality processes.",
+      "q4": "Can I request a platform demonstration?",
+      "a4": "Yes, you can schedule a personalized demo through the 'Schedule Demo' button on our page.",
+      "q5": "What sets Heinsohn apart from other software providers?",
+      "a5": "Over 40 years of experience, regional presence, continuous regulatory compliance, and a 100% web-based modular and configurable platform."
+    }
+  },
+  "solutions": {
+    "pensiones": {
+      "breadcrumb": "Solutions / Digital Solutions / Pension Software Engineering",
+      "statsLabel": "+40 years of experience | +7 million affiliates",
+      "title": "Pension solutions",
+      "description": "Our software is designed for pension funds, insurers, and financial entities seeking to transform their management. With our platforms, you can manage severance pay, mandatory and voluntary pensions, and settle life annuities with full traceability, efficiency, and regulatory compliance.",
+      "cta": "Talk to a pension expert",
+      "stat1Value": "+12",
+      "stat1Label": "million affiliates managed in Colombia and Latam",
+      "stat2Value": "+30",
+      "stat2Label": "years of experience",
+      "stat3Value": "+90,000",
+      "stat3Label": "active users on the platform",
+      "challengesTitle": "Challenges of the pension system in Latin America and how to manage them with our software",
+      "challengesSubtitle": "Latin America's pension system faces transformations that require vision and technology:",
+      "challenge1Title": "Population aging",
+      "challenge1Desc": "More retirees demand agile and sustainable processes.",
+      "challenge2Title": "Financial sustainability",
+      "challenge2Desc": "Deficits in pay-as-you-go systems drive diversification into capitalization funds.",
+      "challenge3Title": "Digitization of procedures",
+      "challenge3Desc": "Affiliates expect self-management, traceability, and a 100% digital experience.",
+      "challenge4Title": "Regulatory pressure",
+      "challenge4Desc": "Changing regulations require reliable and up-to-date reports.",
+      "challenge5Title": "Pensioner payroll",
+      "challenge5Desc": "Mass payments need transparent and error-free settlement.",
+      "challenge6Title": "New players",
+      "challenge6Desc": "Insurers and multi-funds intensify competition and raise service standards.",
+      "modulesTitle": "A unique, modular, and scalable pension platform",
+      "modulesDesc": "Our pension software centralizes pension system administration in a single technological core, from which it is possible to manage mandatory pensions, voluntary pensions, severance pay, and life annuities in an integrated manner.",
+      "modulesDesc2": "Its modular and configurable design allows adaptation to each LATAM country's regulations, handling high operational volumes and ensuring traceability, control, and information consistency throughout the entire pension cycle.",
+      "module1Title": "Mandatory Pensions Module",
+      "module1Desc": "Manages the complete affiliate cycle, from design, enrollment to recognition and payment of the pension, under different regimes and regulatory frameworks.",
+      "module1Features": "Administration of affiliations, work history, and contributions.|Pension settlement in capitalization, pay-as-you-go, or mixed schemes.|Management of changes, transfers, withdrawals, and status changes.|Integrated pensioner payroll with mass processes and total control.|Regulatory parameterization by country and continuous updates to regulatory changes.|Integration with regulatory, accounting, and collection systems.|Generation of executive and detailed reports.|Designed with user experience in mind for greater ease of use.|360° view of the affiliate and employers, providing unified access to bank accounts, relationships, and obligation status.",
+      "module1Stat": "We manage 48% of mandatory pensions in Colombia, representing USD 63 billion",
+      "module1Cta": "Explore the mandatory pensions module",
+      "module2Title": "Life Annuities and Pensioner Payroll Module",
+      "module2Desc": "Manages the settlement and periodic payment of life annuities and pensioner payroll from a 100% web-based and highly automated platform.",
+      "module2Features": "Automatic settlement of life annuities.|Management of survivorships, substitutions, and temporalities.|Mass calculation and payment dispersion processes.|Notifications to pensioners about payments and adjustments.|Integrated document manager for auditing and traceability.|Electronic file, notifications, integration with document manager, upload component and file generation.|Adapts to pension funds, insurers, and occupational risk companies, allowing you to manage both pensioner payrolls and life annuities in one place.",
+      "module2Cta": "Learn about the life annuities module",
+      "module3Title": "Voluntary Pensions Module",
+      "module3Desc": "Manages voluntary pension savings schemes from a multi-fund logic, flexible and oriented to affiliate self-management, with a complete set of processes covering financial, operational, and risk management.",
+      "module3Features": "Administration of periodic and extraordinary contributions.|Mobility between funds according to affiliate risk profile.|Comprehensive management of affiliates, persons, and accounts.|Financial management, valuation, and control of fund-associated risks.|Tax benefit management according to local regulations.|Self-management portals for affiliates and employers.|Regulatory, accounting, and collective contribution reports.|Operational and financial closing of funds with full traceability.",
+      "module3Stat": "We manage 43% of voluntary savings in Colombia, representing USD 5 billion",
+      "module3Cta": "Discover the voluntary pensions module",
+      "module4Title": "Severance Pay Module",
+      "module4Desc": "Manages the complete severance pay cycle with high operational volumes and strict regulatory controls, from affiliate management to fund calculation and withdrawals.",
+      "module4Features": "Comprehensive affiliate and withdrawal management by legal grounds.|Yield, balance, and payment settlement.|Plan and additional benefit administration.|Integration with self-management portals, collection, and accounting.|Regulatory and operational reports for contribution traceability.",
+      "module4Cta": "Explore the severance pay module",
+      "diffTitle": "With our pension solutions, you get scalable and secure software, aligned to regulations and designed to ensure trust and sustainability.",
+      "diffCta": "Explore our pension solutions"
+    },
+    "software": {
+      "breadcrumb": "Solutions / Digital Solutions / Custom Software Development",
+      "statsLabel": "+40 years of experience | +200 projects delivered",
+      "title": "Custom software development",
+      "description": "We create customized technology solutions that adapt to your business processes, optimizing operational efficiency and accelerating your organization's digital transformation.",
+      "cta": "Talk to a development expert",
+      "challengesTitle": "Challenges in digital transformation and how our software solves them",
+      "challengesSubtitle": "Organizations face technological challenges that require custom solutions:",
+      "modulesTitle": "Technology solutions that transform your business",
+      "modulesDesc": "Our development team creates custom software that integrates with your existing systems.",
+      "diffTitle": "With our software development, you get scalable, secure solutions tailored to your business.",
+      "diffCta": "Explore our software solutions"
+    },
+    "uxui": {
+      "breadcrumb": "Solutions / Digital Solutions / UX/UI Design and Development",
+      "statsLabel": "+40 years of experience | +100 products designed",
+      "title": "UX/UI design and development",
+      "description": "We design user-centered digital experiences that maximize usability, accessibility, and satisfaction, transforming complex interfaces into intuitive solutions.",
+      "cta": "Talk to a UX/UI expert",
+      "challengesTitle": "User experience challenges and how we solve them",
+      "challengesSubtitle": "Digital products face usability challenges that directly impact business:",
+      "modulesTitle": "Design services that elevate your digital product",
+      "modulesDesc": "Our UX/UI design team creates digital experiences that combine aesthetics and functionality.",
+      "diffTitle": "With our UX/UI services, you get user-centered designs that drive adoption and satisfaction.",
+      "diffCta": "Explore our UX/UI services"
+    }
+  },
+  "footer": {
+    "mission": "We drive digital transformation with innovative and high-quality technology solutions.",
+    "solutionsTitle": "Solutions",
+    "digitalTransformation": "Digital transformation",
+    "hrPayroll": "Human resources and payroll",
+    "companyTitle": "Company",
+    "home": "Home",
+    "experience": "Our Experience",
+    "solutions": "Our Solutions",
+    "articles": "Articles",
+    "copyright": "© 2024 Heinsohn Business Technology. All rights reserved."
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "contact": "Contact us",
+    "back": "Back"
+  }
+}
