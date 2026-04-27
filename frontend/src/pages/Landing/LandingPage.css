@@ -1,0 +1,205 @@
+.landing-page {
+  min-height: 100vh;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left panel — student image */
+.landing-page__hero {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: linear-gradient(135deg, #87CEEB 0%, #5BA3D9 40%, #4A90D9 100%);
+  overflow: hidden;
+}
+
+.landing-page__hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(ellipse at 30% 20%, rgba(135, 206, 235, 0.8) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(90, 160, 210, 0.6) 0%, transparent 50%);
+  z-index: 1;
+}
+
+.landing-page__hero-img {
+  position: relative;
+  z-index: 2;
+  max-height: 85vh;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.15));
+}
+
+/* Right panel — branding + login */
+.landing-page__right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(160deg, #7B1FA2 0%, #512DA8 30%, #311B92 60%, #00BCD4 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.landing-page__right::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -30%;
+  width: 100%;
+  height: 200%;
+  background: radial-gradient(ellipse, rgba(0, 188, 212, 0.3) 0%, transparent 60%);
+  z-index: 0;
+}
+
+.landing-page__branding {
+  padding: var(--space-2xl) var(--space-2xl) var(--space-lg);
+  position: relative;
+  z-index: 1;
+}
+
+.landing-page__logo-text {
+  font-size: 4.5rem;
+  font-weight: 900;
+  color: var(--color-white);
+  letter-spacing: 6px;
+  line-height: 1;
+  margin-bottom: var(--space-sm);
+}
+
+.landing-page__subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 400;
+}
+
+/* Login form card */
+.landing-page__form-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  padding: var(--space-lg) var(--space-2xl) var(--space-2xl);
+  position: relative;
+  z-index: 1;
+}
+
+.landing-page__form-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl) var(--space-xl) var(--space-2xl);
+  width: 100%;
+  max-width: 420px;
+  box-shadow: var(--shadow-lg);
+}
+
+/* Role toggle */
+.landing-page__toggle {
+  display: flex;
+  margin-bottom: var(--space-xl);
+  background: var(--color-bg);
+  border-radius: var(--radius-full);
+  padding: 4px;
+  gap: 4px;
+}
+
+.landing-page__toggle-btn {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: var(--radius-full);
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: transparent;
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.landing-page__toggle-btn--active {
+  background: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: 0 2px 8px rgba(81, 45, 168, 0.3);
+}
+
+/* Form fields */
+.landing-page__field {
+  margin-bottom: var(--space-lg);
+}
+
+.landing-page__label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.landing-page__input {
+  width: 100%;
+  padding: 12px var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--color-text-primary);
+  background: var(--color-white);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.landing-page__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.landing-page__input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(81, 45, 168, 0.1);
+}
+
+.landing-page__submit {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 700;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.landing-page__submit:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-1px);
+}
+
+.landing-page__submit:active {
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .landing-page {
+    flex-direction: column;
+  }
+
+  .landing-page__hero {
+    min-height: 30vh;
+  }
+
+  .landing-page__logo-text {
+    font-size: 3rem;
+  }
+
+  .landing-page__branding {
+    padding: var(--space-xl);
+  }
+
+  .landing-page__form-wrapper {
+    padding: var(--space-lg);
+  }
+}

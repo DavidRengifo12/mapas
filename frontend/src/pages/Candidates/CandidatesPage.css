@@ -1,0 +1,10 @@
+.candidates-page__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-xl);
+}
+
+.candidates-page__table-wrap {
+  overflow-x: auto;
+}
